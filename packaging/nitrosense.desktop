@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=NitroSense
+Comment=Acer Nitro fan control, power plans, and live monitoring
+Exec=/usr/local/bin/nitrosense-ui --toggle
+Icon=nitrosense
+Terminal=false
+Categories=System;Utility;HardwareSettings;
+StartupWMClass=nitrosense
+StartupNotify=false
+X-KDE-GlobalAccel-CommandShortcut=true

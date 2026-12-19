@@ -1,0 +1,20 @@
+[Unit]
+Description=NitroSense for Linux Fan Control Daemon
+After=multi-user.target systemd-modules-load.service tuned-ppd.service
+Wants=tuned-ppd.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/nitrosense-daemon
+RuntimeDirectory=nitrosense
+RuntimeDirectoryMode=0755
+StateDirectory=nitrosense
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/sys/devices/platform /sys/module/linuwu_sense /sys/firmware/acpi /run/nitrosense /etc/nitrosense
+
+[Install]
+WantedBy=multi-user.target

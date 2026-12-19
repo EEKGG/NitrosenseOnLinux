@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=NitroSense (System Tray)
+Comment=Start NitroSense minimized in the system tray
+Exec=/usr/local/bin/nitrosense-ui --minimized
+Icon=nitrosense
+Terminal=false
+Categories=System;Utility;
+X-GNOME-Autostart-enabled=true

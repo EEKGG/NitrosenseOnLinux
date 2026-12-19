@@ -1,0 +1,4 @@
+# Acer Nitro AN515-46 NitroSense & micmute keys (matching upstream AN515-47 / AN515-58)
+evdev:atkbd:dmi:bvn*:bvr*:bd*:svnAcer*:pnNitro*AN*515-46:*
+ KEYBOARD_KEY_66=micmute
+ KEYBOARD_KEY_f5=prog1

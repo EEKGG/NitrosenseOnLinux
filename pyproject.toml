@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nitrosense-linux"
+version = "0.1.0"
+description = "NitroSense-style fan control, power profile, and hardware monitoring app for Acer Nitro laptops on Linux (Fedora/KDE)"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [{ name = "NitroSense for Linux Contributors" }]
+keywords = ["acer", "nitro", "nitrosense", "linux", "fedora", "kde", "fan-control", "linuwu-sense"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Hardware",
+]
+dependencies = [
+    "PySide6>=6.5",
+    "psutil>=5.9",
+]
+
+[project.scripts]
+nitrosense-daemon = "nitrosense.daemon.server:main"
+nitrosense-ui = "nitrosense.ui.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"nitrosense.ui" = ["assets/*.svg"]
